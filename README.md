@@ -267,6 +267,12 @@ Other NodeRings integrations: [Terraform/OpenTofu](https://github.com/noderings/
 [cert-manager](https://github.com/noderings/cert-manager-webhook-noderings),
 [Go SDK](https://github.com/noderings/noderings-go).
 
+## Links
+
+- Website: [noderings.com](https://noderings.com)
+- Docs: [docs.noderings.com](https://docs.noderings.com)
+- Guide: [noderings.com/blog/prometheus-service-discovery](https://noderings.com/blog/prometheus-service-discovery)
+
 ## License
 
 [Apache 2.0](LICENSE)
