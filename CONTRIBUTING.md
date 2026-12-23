@@ -4,7 +4,7 @@ Thanks for helping improve prometheus-noderings-sd.
 
 1. Open an issue describing the bug or change before large pull requests.
 2. Fork the repository and create a topic branch.
-3. Run `make test` and `make lint`; both must pass. Unit tests use fakes and need no token.
+3. Run `make check` (lint, tidy check, tests); it must pass. Unit tests use fakes and need no token.
 4. Add tests for new behaviour. When you change API calls or labels, also run
    `NODERINGS_TOKEN=... make e2e`. It only reads from the API and runs a real Prometheus
    in Docker to check that every VM is discovered.

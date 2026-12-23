@@ -209,7 +209,7 @@ func run(logger *slog.Logger, o options) error {
 
 func loadToken(file string) (string, error) {
 	if file != "" {
-		b, err := os.ReadFile(file)
+		b, err := os.ReadFile(file) //nolint:gosec // G304: the operator chooses the token file with a flag
 		if err != nil {
 			return "", fmt.Errorf("reading --noderings.token-file: %w", err)
 		}
